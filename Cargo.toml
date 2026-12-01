@@ -1,0 +1,17 @@
+[package]
+name = "wuwa-keyfinder"
+version = "0.4.0"
+edition = "2024"
+description = "macOS ARM64 Unreal Engine AES key scanner with Wuthering Waves external-key recovery"
+license = "MIT"
+repository = "https://github.com/lliooly/ue-key-finder-mac"
+
+[dependencies]
+base64 = "0.22.1"
+flate2 = "1.1.10"
+num-bigint = "0.4.8"
+serde_json = "1.0.154"
+
+[profile.release]
+strip = true
+lto = true
